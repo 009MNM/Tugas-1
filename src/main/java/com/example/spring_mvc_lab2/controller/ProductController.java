@@ -91,4 +91,17 @@ public class ProductController {
 
         return "product/categories";
     }
+    @GetMapping("/statistics")
+    public String showStatistics(Model model) {
+        // Pastikan nama variabel (key) di bawah ini sesuai dengan di HTML
+        model.addAttribute("totalProducts", productService.findAll().size());
+        model.addAttribute("lowStockCount", productService.getLowStockCount());
+        model.addAttribute("avgPrice", productService.getAveragePrice());
+        model.addAttribute("categoryStats", productService.getCountByCategory()); // Cek ini!
+        model.addAttribute("mostExpensive", productService.getMostExpensive());
+        model.addAttribute("cheapest", productService.getCheapest());
+        model.addAttribute("title", "Inventory Analytics");
+
+        return "statistics";
+    }
 }

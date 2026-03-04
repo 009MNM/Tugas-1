@@ -14,11 +14,12 @@ public class ProductService {
     private List<Product> products = new ArrayList<>();
 
     public ProductService() {
-        products.add(new Product(1L, "Laptop ASUS", "Elektronik", 15000000.0, 10));
-        products.add(new Product(2L, "iPhone 15", "Elektronik", 18000000.0, 5));
-        products.add(new Product(3L, "Java Programming", "Buku", 150000.0, 50));
-        products.add(new Product(4L, "Kopi Kenangan", "Makanan", 25000.0, 100));
-        products.add(new Product(5L, "Headset Sony", "Elektronik", 2000000.0, 15));
+        products.add(new Product(1L, "Laptop ASUS", "Elektronik", 12500000.0, 15));
+        products.add(new Product(2L, "Mouse Logitech", "Elektronik", 350000.0, 50));
+        products.add(new Product(3L, "Buku Java Programming", "Buku", 150000.0, 30));
+        products.add(new Product(4L, "Kopi Arabica 250g", "Makanan", 85000.0, 100));
+        products.add(new Product(5L, "Headphone Sony", "Elektronik", 1200000.0, 20));
+        products.add(new Product(6L, "Novel Laskar Pelangi", "Buku", 75000.0, 45));
     }
 
     public List<Product> findAll() {
